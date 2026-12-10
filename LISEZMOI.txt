@@ -1,0 +1,43 @@
+MON BUDGET – application de budget, sans compte et sans Claude
+================================================================
+
+Tes données (budgets, dépenses, revenus, calendrier) restent uniquement dans le
+navigateur de ton appareil. Elles ne sont envoyées nulle part.
+
+
+1) ESSAYER TOUT DE SUITE
+   Ouvre le fichier « index.html » dans Chrome, sur l'ordinateur ou le téléphone.
+   Tout fonctionne, et les données sont enregistrées dans ce navigateur.
+
+
+2) L'INSTALLER COMME UNE VRAIE APPLICATION SUR LE TÉLÉPHONE (gratuit)
+   Pour avoir une icône sur l'écran d'accueil et l'utiliser sans Internet, il faut
+   mettre ces fichiers en ligne une fois. Avec GitHub Pages :
+
+   a. Crée un compte gratuit sur https://github.com
+   b. Crée un nouveau dépôt (« New repository »), nom : mon-budget, Public.
+   c. Dans le dépôt : « Add file » > « Upload files », dépose ces 5 fichiers :
+        index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+      puis « Commit changes ».
+   d. « Settings » > « Pages » > Source : « Deploy from a branch »,
+      branche « main », dossier « / (root) », puis « Save ».
+   e. Une à deux minutes plus tard, l'adresse apparaît :
+        https://TON-NOM.github.io/mon-budget/
+   f. Sur le téléphone, ouvre cette adresse dans Chrome, touche ⋮ puis
+      « Installer l'application ».  (iPhone : Safari > Partager > « Sur l'écran d'accueil »)
+
+   Le dépôt public ne contient que l'application vide : tes chiffres restent sur
+   ton téléphone, ni GitHub ni personne d'autre ne les voit.
+
+
+3) SAUVEGARDER TES DONNÉES DANS TON EMAIL (important)
+   Si tu effaces les données du navigateur ou si tu changes de téléphone, les données
+   du téléphone sont perdues. Donc, de temps en temps :
+     Réglages (⚙) > écris ton adresse email > « Envoyer une sauvegarde à mon email ».
+     Le téléphone ouvre le choix des applications : choisis Gmail, le fichier de
+     sauvegarde est déjà joint, mets ton adresse et envoie.
+   Pour récupérer tes données (nouveau téléphone, navigateur effacé…) :
+     ouvre l'email, télécharge le fichier joint, puis
+     Réglages > « Restaurer depuis un fichier ».
+   Tu peux aussi utiliser « Télécharger une sauvegarde » et garder le fichier toi-même.
+   L'application te rappelle de sauvegarder si ta dernière sauvegarde date de plus de 30 jours.
